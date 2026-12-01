@@ -1,0 +1,308 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffaf7;
+    color: #59413c;
+    text-align: center;
+}
+
+
+/* PART 1: WELCOME */
+
+.hero {
+    min-height: 100vh;
+    padding: 100px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #f8d7df,
+        #fceee8,
+        #f6d5bd
+    );
+
+    position: relative;
+    overflow: hidden;
+}
+
+.hearts {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #bd7185;
+
+    animation: float 3s infinite ease-in-out;
+}
+
+.subtitle,
+.small-title {
+    color: #a45c72;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 8vw, 75px);
+    color: #9c526b;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    max-width: 500px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    background: #a45c72;
+    color: white;
+    padding: 16px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #814257;
+    transform: translateY(-4px);
+}
+
+.flower {
+    font-size: 45px;
+    margin-top: 40px;
+}
+
+
+/* PART 2: MEMORIES */
+
+.section {
+    padding: 100px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section h2,
+.surprise-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #9c526b;
+    margin-bottom: 25px;
+}
+
+.description {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    line-height: 2;
+    color: #806b65;
+}
+
+.memory-card {
+    background: white;
+    max-width: 550px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px rgba(150, 90, 100, 0.12);
+
+    transition: 0.3s;
+}
+
+.memory-card:hover {
+    transform: translateY(-8px);
+}
+
+.memory-card img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.memory-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #a45c72;
+    font-size: 24px;
+    margin: 20px 0 10px;
+}
+
+.memory-card p {
+    line-height: 1.8;
+    color: #806b65;
+}
+
+
+/* PART 3: SURPRISE */
+
+.surprise-section {
+    background: #f9e7e8;
+    padding: 100px 20px;
+}
+
+.letter {
+    background: #fffaf7;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 40px 30px;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px rgba(150, 90, 100, 0.12);
+
+    line-height: 2;
+}
+
+.letter p {
+    margin-bottom: 20px;
+}
+
+.letter h3 {
+    color: #a45c72;
+    font-family: 'Playfair Display', serif;
+    margin-top: 25px;
+}
+
+.signature {
+    color: #a45c72;
+    font-weight: bold;
+}
+
+
+/* MUSIC SURPRISE */
+
+.music-box {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 40px 25px;
+
+    background: #fffaf7;
+    border-radius: 25px;
+
+    box-shadow: 0 8px 30px rgba(150, 90, 100, 0.12);
+}
+
+.music-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.music-box h3 {
+    font-family: 'Playfair Display', serif;
+    color: #9c526b;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.music-box p {
+    color: #806b65;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* BUTTON */
+
+button {
+    background: #a45c72;
+    color: white;
+
+    border: none;
+    padding: 17px 35px;
+
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+
+    border-radius: 30px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #814257;
+    transform: scale(1.05);
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: default;
+}
+
+
+/* SURPRISE MESSAGE */
+
+#surprise-message {
+    margin-top: 30px;
+
+    font-size: 22px;
+    color: #a45c72;
+
+    font-family: 'Playfair Display', serif;
+    line-height: 2;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #9c526b;
+    color: white;
+    padding: 35px 20px;
+    line-height: 2;
+}
+
+
+/* FLOATING ANIMATION */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* MOBILE VERSION */
+
+@media (max-width: 600px) {
+
+    .section h2,
+    .surprise-section h2 {
+        font-size: 29px;
+    }
+
+    .letter {
+        padding: 30px 20px;
+    }
+
+    .music-box {
+        padding: 30px 20px;
+    }
+
+    .memory-card {
+        margin: 25px auto;
+    }
+}
